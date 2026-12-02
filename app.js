@@ -5,12 +5,14 @@
 let score=0;
 //Créer une liste de questions
 let questions=[
+    "Que faire quand on est malade ?",
     "Combien font 3+4 ?",
     "Quelle est la couleur du ciel quand il fait beau ? (Sans majuscule)",
     "Quel mot-clé crée une varaible modifiable en JS ? (Sans majuscule)"
 ]
 //Créer une liste de réponses
 let reponses=[
+    "aller voir un médecin",
     "7",
     "bleu",
     "let",
