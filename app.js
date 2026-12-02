@@ -10,7 +10,7 @@ let questions=[
     "Quel mot-clé crée une varaible modifiable en JS ? (Sans majuscule)"
 ]
 //Créer une liste de réponses
-let reponses[
+let reponses=[
     "7",
     "bleu",
     "let",
